@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Steadfast Design v2</title>
+<link rel="stylesheet" href="v2.css">
+<style>
+body { background: #ECEEF2; }
+.board { max-width: 1880px; margin: 0 auto; padding: 56px 48px 0; }
+header { display: flex; justify-content: space-between; align-items: flex-end; gap: 40px; flex-wrap: wrap; padding-bottom: 36px; border-bottom: 1px solid #D9DDE3; }
+header h1 { margin: 0; }
+header p { margin: 10px 0 0; font-size: 15px; color: #4E5869; max-width: 620px; line-height: 1.5; }
+.meta { font-size: 13px; color: #4E5869; text-align: right; line-height: 1.6; }
+section { padding-top: 52px; }
+.sh { display: flex; align-items: baseline; gap: 16px; margin-bottom: 28px; }
+.sh h2 { margin: 0; font-size: 22px; font-weight: 700; letter-spacing: -.02em; }
+.sh p { margin: 0; font-size: 14px; color: #4E5869; }
+.brand { display: grid; grid-template-columns: 1.1fr 1fr; gap: 24px; }
+.panel { background: #fff; border: 1px solid #E3E6EB; border-radius: 20px; padding: 28px; }
+.panel h3 { margin: 0 0 18px; font-size: 13px; font-weight: 600; color: #4E5869; }
+.lockups { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px; }
+.lockup { height: 120px; border-radius: 14px; display: flex; align-items: center; justify-content: center; }
+.appicon { width: 64px; height: 64px; border-radius: 15px; background: var(--hero); display: flex; align-items: center; justify-content: center; flex-shrink: 0; box-shadow: 0 6px 16px -6px rgba(14,23,38,.4); }
+.type { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 24px; padding-top: 24px; border-top: 1px solid #E3E6EB; }
+.type .big { font-size: 40px; font-weight: 700; letter-spacing: -.035em; line-height: 1; }
+.type .ser { font-family: var(--scripture); font-style: italic; font-size: 34px; line-height: 1; }
+.type small { display: block; margin-top: 10px; font-size: 13px; color: #4E5869; }
+.pals { display: flex; flex-direction: column; gap: 14px; }
+.pal { border: 1px solid #E3E6EB; border-radius: 16px; padding: 16px; }
+.pal-head { display: flex; gap: 14px; align-items: center; }
+.pal-head b { display: block; font-size: 16px; letter-spacing: -.01em; }
+.pal-head em { font-style: normal; font-size: 11px; font-weight: 600; color: #1F8A5B; background: #E3F3EA; padding: 3px 8px; border-radius: 10px; margin-left: 6px; vertical-align: 2px; }
+.pal-head span { display: block; font-size: 13px; color: #4E5869; margin-top: 2px; }
+.sw { display: flex; gap: 6px; margin-top: 14px; }
+.sw i { flex: 1; height: 26px; border-radius: 7px; box-shadow: inset 0 0 0 1px rgba(14,23,38,.08); }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, 414px); gap: 56px 36px; }
+.grid.three { grid-template-columns: repeat(3, 414px); }
+figure { margin: 0; width: 414px; }
+.device { position: relative; padding: 12px; border-radius: 60px; background: #0B0F17; box-shadow: inset 0 0 0 1.5px #343B48, 0 30px 60px -22px rgba(14,23,38,.4); }
+.device iframe { display: block; width: 390px; height: 844px; border: 0; border-radius: 48px; background: #fff; }
+.island { position: absolute; top: 23px; left: 50%; width: 122px; height: 35px; margin-left: -61px; border-radius: 18px; background: #000; }
+figcaption { padding: 18px 4px 0; display: flex; gap: 12px; }
+figcaption .n { font-size: 13px; font-weight: 600; color: #8A93A3; }
+figcaption b { display: block; font-size: 15px; font-weight: 600; letter-spacing: -.01em; }
+figcaption span { display: block; font-size: 13px; color: #4E5869; margin-top: 2px; }
+.darkband { margin: 64px -48px 0; padding: 4px 48px 96px; background: #05080F; color: #EDF1F7; }
+.darkband .sh p, .darkband figcaption span { color: #A3ADBD; }
+.darkband figcaption b { color: #EDF1F7; }
+.darkband .device { box-shadow: inset 0 0 0 1.5px #2A303B, 0 30px 60px -22px rgba(0,0,0,.6); }
+.note { font-size: 13px; color: #4E5869; margin-top: 18px; }
+</style>
+</head>
+<body>
+<div class="board">
+  <header>
+    <div>
+      <h1><span class="wordmark" style="font-size:44px;color:#0E1726"><span style="color:#2A3170;display:inline-flex"><svg width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"><path d="M5 20.5V12a7 7 0 0 1 14 0v8.5"/></svg></span>Steadfast</span></h1>
+      <p>Design v2 · crisp and trustworthy · palette C chosen. Inter for the interface, Newsreader for Scripture only. The rainbow moves to supporting roles: the app icon's inner arch and a thin rule on the splash.</p>
+    </div>
+    <div class="meta">iOS app screens · v2 draft<br>September 2026<br>Light and dark</div>
+  </header>
+
+  <section>
+    <div class="sh"><h2>Brand</h2><p>Wordmark-led identity. The arch reads as shelter, and as the covenant bow.</p></div>
+    <div class="brand">
+      <div class="panel">
+        <h3>Wordmark and app icon</h3>
+        <div class="lockups">
+          <div class="lockup" style="background:#F6F7F9"><span class="wordmark" style="font-size:28px;color:#0E1726"><span style="color:#2A3170;display:inline-flex"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"><path d="M5 20.5V12a7 7 0 0 1 14 0v8.5"/></svg></span>Steadfast</span></div>
+          <div class="lockup" style="background:#0A0F18"><span class="wordmark" style="font-size:28px;color:#EDF1F7"><span style="color:#A9C3F0;display:inline-flex"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"><path d="M5 20.5V12a7 7 0 0 1 14 0v8.5"/></svg></span>Steadfast</span></div>
+          <div class="lockup art" style="background-position:center 75%"><span class="wordmark" style="font-size:28px;color:#fff;position:relative;z-index:1"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"><path d="M5 20.5V12a7 7 0 0 1 14 0v8.5"/></svg>Steadfast</span></div>
+        </div>
+        <div style="display:flex;gap:18px;align-items:center;margin-top:20px"><div class="appicon" data-palette="a"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke-linecap="round"><defs><linearGradient id="rba" x1="0" x2="1"><stop offset="0" stop-color="#E5484D"/><stop offset=".2" stop-color="#F28C28"/><stop offset=".4" stop-color="#F5C542"/><stop offset=".6" stop-color="#3FA15A"/><stop offset=".8" stop-color="#2E6FD8"/><stop offset="1" stop-color="#7B4FC9"/></linearGradient></defs><path d="M5 20.5V12a7 7 0 0 1 14 0v8.5" stroke="#fff" stroke-width="3"/><path d="M9.2 20.5V13a2.8 2.8 0 0 1 5.6 0v7.5" stroke="url(#rba)" stroke-width="1.6"/></svg></div><div class="appicon" data-palette="b"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke-linecap="round"><defs><linearGradient id="rbb" x1="0" x2="1"><stop offset="0" stop-color="#E5484D"/><stop offset=".2" stop-color="#F28C28"/><stop offset=".4" stop-color="#F5C542"/><stop offset=".6" stop-color="#3FA15A"/><stop offset=".8" stop-color="#2E6FD8"/><stop offset="1" stop-color="#7B4FC9"/></linearGradient></defs><path d="M5 20.5V12a7 7 0 0 1 14 0v8.5" stroke="#fff" stroke-width="3"/><path d="M9.2 20.5V13a2.8 2.8 0 0 1 5.6 0v7.5" stroke="url(#rbb)" stroke-width="1.6"/></svg></div><div class="appicon" data-palette="c"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke-linecap="round"><defs><linearGradient id="rbc" x1="0" x2="1"><stop offset="0" stop-color="#E5484D"/><stop offset=".2" stop-color="#F28C28"/><stop offset=".4" stop-color="#F5C542"/><stop offset=".6" stop-color="#3FA15A"/><stop offset=".8" stop-color="#2E6FD8"/><stop offset="1" stop-color="#7B4FC9"/></linearGradient></defs><path d="M5 20.5V12a7 7 0 0 1 14 0v8.5" stroke="#fff" stroke-width="3"/><path d="M9.2 20.5V13a2.8 2.8 0 0 1 5.6 0v7.5" stroke="url(#rbc)" stroke-width="1.6"/></svg></div><span style="font-size:13px;color:#4E5869">App icon in each palette. The inner arch carries the rainbow.</span></div>
+        <div class="type">
+          <div><div class="big">Aa Inter</div><small>Interface: titles, labels, numbers. Tight tracking, tabular figures.</small></div>
+          <div><div class="ser">Aa Newsreader</div><small>Scripture only, so verses always stand apart from the interface.</small></div>
+        </div>
+      </div>
+      <div class="panel"><h3>Palette options</h3><div class="pals"><div class="pal">
+    <div class="pal-head"><div class="appicon" data-palette="a"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke-linecap="round"><defs><linearGradient id="rba" x1="0" x2="1"><stop offset="0" stop-color="#E5484D"/><stop offset=".2" stop-color="#F28C28"/><stop offset=".4" stop-color="#F5C542"/><stop offset=".6" stop-color="#3FA15A"/><stop offset=".8" stop-color="#2E6FD8"/><stop offset="1" stop-color="#7B4FC9"/></linearGradient></defs><path d="M5 20.5V12a7 7 0 0 1 14 0v8.5" stroke="#fff" stroke-width="3"/><path d="M9.2 20.5V13a2.8 2.8 0 0 1 5.6 0v7.5" stroke="url(#rba)" stroke-width="1.6"/></svg></div><div><b>Navy & Gold</b><span>Evolved from today's blue and yellow. Established, calm, trustworthy.</span></div></div>
+    <div class="sw"><i style="background:#16325C" title="#16325C"></i><i style="background:#1B3D6E" title="#1B3D6E"></i><i style="background:#D4A23C" title="#D4A23C"></i><i style="background:#1F8A5B" title="#1F8A5B"></i><i style="background:#F6F7F9" title="#F6F7F9"></i><i style="background:#0E1726" title="#0E1726"></i></div></div><div class="pal">
+    <div class="pal-head"><div class="appicon" data-palette="b"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke-linecap="round"><defs><linearGradient id="rbb" x1="0" x2="1"><stop offset="0" stop-color="#E5484D"/><stop offset=".2" stop-color="#F28C28"/><stop offset=".4" stop-color="#F5C542"/><stop offset=".6" stop-color="#3FA15A"/><stop offset=".8" stop-color="#2E6FD8"/><stop offset="1" stop-color="#7B4FC9"/></linearGradient></defs><path d="M5 20.5V12a7 7 0 0 1 14 0v8.5" stroke="#fff" stroke-width="3"/><path d="M9.2 20.5V13a2.8 2.8 0 0 1 5.6 0v7.5" stroke="url(#rbb)" stroke-width="1.6"/></svg></div><div><b>Ink & Teal</b><span>Health and safety tech. Fresh, clinical, less churchy.</span></div></div>
+    <div class="sw"><i style="background:#0F6B64" title="#0F6B64"></i><i style="background:#11776F" title="#11776F"></i><i style="background:#E0913A" title="#E0913A"></i><i style="background:#1F8A5B" title="#1F8A5B"></i><i style="background:#F6F7F9" title="#F6F7F9"></i><i style="background:#0E1726" title="#0E1726"></i></div></div><div class="pal">
+    <div class="pal-head"><div class="appicon" data-palette="c"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke-linecap="round"><defs><linearGradient id="rbc" x1="0" x2="1"><stop offset="0" stop-color="#E5484D"/><stop offset=".2" stop-color="#F28C28"/><stop offset=".4" stop-color="#F5C542"/><stop offset=".6" stop-color="#3FA15A"/><stop offset=".8" stop-color="#2E6FD8"/><stop offset="1" stop-color="#7B4FC9"/></linearGradient></defs><path d="M5 20.5V12a7 7 0 0 1 14 0v8.5" stroke="#fff" stroke-width="3"/><path d="M9.2 20.5V13a2.8 2.8 0 0 1 5.6 0v7.5" stroke="url(#rbc)" stroke-width="1.6"/></svg></div><div><b>Midnight & Dawn <em>Chosen</em></b><span>Indigo warming to dawn. Most emotional; ties into the imagery.</span></div></div>
+    <div class="sw"><i style="background:#2A3170" title="#2A3170"></i><i style="background:#40306E" title="#40306E"></i><i style="background:#EE8450" title="#EE8450"></i><i style="background:#1F8A5B" title="#1F8A5B"></i><i style="background:#F6F7F9" title="#F6F7F9"></i><i style="background:#0E1726" title="#0E1726"></i></div></div></div></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sh"><h2>Pick a palette</h2><p>The same home screen in each option, light and dark.</p></div>
+    <div class="grid three"><figure><div class="device"><iframe src="home.html?palette=a" title="Navy & Gold"></iframe><div class="island"></div></div>
+      <figcaption><span class="n">A</span><div><b>Navy & Gold</b><span>Light</span></div></figcaption></figure><figure><div class="device"><iframe src="home.html?palette=b" title="Ink & Teal"></iframe><div class="island"></div></div>
+      <figcaption><span class="n">B</span><div><b>Ink & Teal</b><span>Light</span></div></figcaption></figure><figure><div class="device"><iframe src="home.html?palette=c" title="Midnight & Dawn"></iframe><div class="island"></div></div>
+      <figcaption><span class="n">C</span><div><b>Midnight & Dawn</b><span>Light</span></div></figcaption></figure><figure><div class="device"><iframe src="home.html?palette=a&theme=dark" title="Navy & Gold"></iframe><div class="island"></div></div>
+      <figcaption><span class="n">A</span><div><b>Navy & Gold</b><span>Dark</span></div></figcaption></figure><figure><div class="device"><iframe src="home.html?palette=b&theme=dark" title="Ink & Teal"></iframe><div class="island"></div></div>
+      <figcaption><span class="n">B</span><div><b>Ink & Teal</b><span>Dark</span></div></figcaption></figure><figure><div class="device"><iframe src="home.html?palette=c&theme=dark" title="Midnight & Dawn"></iframe><div class="island"></div></div>
+      <figcaption><span class="n">C</span><div><b>Midnight & Dawn</b><span>Dark</span></div></figcaption></figure></div>
+  </section>
+
+  <section>
+    <div class="sh"><h2>Screens</h2><p>Palette C, Midnight &amp; Dawn, as chosen.</p></div>
+    <div class="grid"><figure><div class="device"><iframe src="splash.html?palette=c" title="Splash"></iframe><div class="island"></div></div>
+      <figcaption><span class="n">01</span><div><b>Splash</b><span>Full-bleed dawn imagery, wordmark, anchor verse.</span></div></figcaption></figure><figure><div class="device"><iframe src="choose.html?palette=c" title="Choose a mode"></iframe><div class="island"></div></div>
+      <figcaption><span class="n">02</span><div><b>Choose a mode</b><span>Two clear paths; safety noted in both.</span></div></figcaption></figure><figure><div class="device"><iframe src="home.html?palette=c" title="Adult home"></iframe><div class="island"></div></div>
+      <figcaption><span class="n">03</span><div><b>Adult home</b><span>Status first, one tap to reach out, verse on imagery.</span></div></figcaption></figure><figure><div class="device"><iframe src="blocked.html?palette=c" title="Blocked moment"></iframe><div class="island"></div></div>
+      <figcaption><span class="n">04</span><div><b>Blocked moment</b><span>Scripture on imagery, grace, then a way out.</span></div></figcaption></figure><figure><div class="device"><iframe src="reachout.html?palette=c" title="Reach out"></iframe><div class="island"></div></div>
+      <figcaption><span class="n">05</span><div><b>Reach out</b><span>Quick messages, a call, and 988.</span></div></figcaption></figure><figure><div class="device"><iframe src="hub.html?palette=c" title="Parent controls"></iframe><div class="island"></div></div>
+      <figcaption><span class="n">06</span><div><b>Parent controls</b><span>Everything a parent sets, behind the PIN.</span></div></figcaption></figure><figure><div class="device"><iframe src="kid.html?palette=c" title="Child's home"></iframe><div class="island"></div></div>
+      <figcaption><span class="n">07</span><div><b>Child's home</b><span>Time left, requests, people they can always reach.</span></div></figcaption></figure><figure><div class="device"><iframe src="pin.html?palette=c" title="Parent PIN"></iframe><div class="island"></div></div>
+      <figcaption><span class="n">08</span><div><b>Parent PIN</b><span>Calm, oversized keypad.</span></div></figcaption></figure></div>
+    <p class="note">Board imagery is placeholder art. The app uses real photos of national parks and natural wonders (Wikimedia Commons; credits in the app).</p>
+  </section>
+
+  <div class="darkband">
+    <section>
+      <div class="sh"><h2 style="color:#EDF1F7">Dark mode</h2><p>For nights, when it matters most. Imagery stays; surfaces step down.</p></div>
+      <div class="grid"><figure><div class="device"><iframe src="splash.html?palette=c&theme=dark" title="Splash"></iframe><div class="island"></div></div>
+      <figcaption><span class="n">01</span><div><b>Splash</b><span>Dark</span></div></figcaption></figure><figure><div class="device"><iframe src="choose.html?palette=c&theme=dark" title="Choose a mode"></iframe><div class="island"></div></div>
+      <figcaption><span class="n">02</span><div><b>Choose a mode</b><span>Dark</span></div></figcaption></figure><figure><div class="device"><iframe src="home.html?palette=c&theme=dark" title="Adult home"></iframe><div class="island"></div></div>
+      <figcaption><span class="n">03</span><div><b>Adult home</b><span>Dark</span></div></figcaption></figure><figure><div class="device"><iframe src="blocked.html?palette=c&theme=dark" title="Blocked moment"></iframe><div class="island"></div></div>
+      <figcaption><span class="n">04</span><div><b>Blocked moment</b><span>Dark</span></div></figcaption></figure><figure><div class="device"><iframe src="reachout.html?palette=c&theme=dark" title="Reach out"></iframe><div class="island"></div></div>
+      <figcaption><span class="n">05</span><div><b>Reach out</b><span>Dark</span></div></figcaption></figure><figure><div class="device"><iframe src="hub.html?palette=c&theme=dark" title="Parent controls"></iframe><div class="island"></div></div>
+      <figcaption><span class="n">06</span><div><b>Parent controls</b><span>Dark</span></div></figcaption></figure><figure><div class="device"><iframe src="kid.html?palette=c&theme=dark" title="Child's home"></iframe><div class="island"></div></div>
+      <figcaption><span class="n">07</span><div><b>Child's home</b><span>Dark</span></div></figcaption></figure><figure><div class="device"><iframe src="pin.html?palette=c&theme=dark" title="Parent PIN"></iframe><div class="island"></div></div>
+      <figcaption><span class="n">08</span><div><b>Parent PIN</b><span>Dark</span></div></figcaption></figure></div>
+    </section>
+  </div>
+</div>
+</body>
+</html>

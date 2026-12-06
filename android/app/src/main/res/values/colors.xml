@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Design v2, palette C "Midnight & Dawn" (plan/brand-notes.md). -->
+    <color name="steadfast_midnight">#0C1226</color>
+    <color name="steadfast_indigo">#2A3170</color>
+</resources>

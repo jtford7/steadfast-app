@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Uninstall protection (admin/UninstallGuard.kt). No policies: Steadfast asks for device admin only
+  because Android won't uninstall an app while it's an active admin. It never locks, wipes, or
+  changes anything on the phone.
+-->
+<device-admin>
+    <uses-policies />
+</device-admin>

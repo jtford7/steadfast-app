@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Child's home</title>
+<script>const q=new URLSearchParams(location.search);document.documentElement.dataset.theme=q.get('theme')||'light';document.documentElement.dataset.palette=q.get('palette')||'a';</script>
+<link rel="stylesheet" href="v2.css">
+
+</head>
+<body>
+<div class="screen">
+  <div class="statusbar"><span>9:41</span><span class="sys"><svg width="18" height="12" viewBox="0 0 18 12" fill="currentColor"><rect y="8" width="3" height="4" rx="1"/><rect x="5" y="5.5" width="3" height="6.5" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" width="3" height="12" rx="1"/></svg><svg width="16" height="12" viewBox="0 0 16 12" fill="currentColor"><path d="M8 2.3c2.3 0 4.4.9 6 2.4l1.3-1.3C13.4 1.5 10.8.4 8 .4S2.6 1.5.7 3.4L2 4.7c1.6-1.5 3.7-2.4 6-2.4Z"/><path d="M8 5.8c1.3 0 2.6.5 3.5 1.4l1.3-1.3C11.5 4.7 9.8 4 8 4s-3.5.7-4.8 1.9l1.3 1.3C5.4 6.3 6.7 5.8 8 5.8Z"/><path d="M8 9.2c.5 0 1 .2 1.4.6L8 11.6 6.6 9.8c.4-.4.9-.6 1.4-.6Z"/></svg><svg width="27" height="13" viewBox="0 0 27 13"><rect x=".5" y=".5" width="23" height="12" rx="3.5" fill="none" stroke="currentColor" opacity=".4"/><rect x="2" y="2" width="20" height="9" rx="2" fill="currentColor"/><path d="M25 4.5v4c.8-.3 1.4-1.1 1.4-2s-.6-1.7-1.4-2Z" fill="currentColor" opacity=".4"/></svg></span></div>
+  <div class="content" style="gap:16px;padding-top:6px">
+    <div class="row-flex" style="justify-content:space-between"><span class="wordmark" style="font-size:19px;color:var(--ink)"><span style="color:var(--primary-text);display:inline-flex"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"><path d="M5 20.5V12a7 7 0 0 1 14 0v8.5"/></svg></span>Steadfast</span><div class="row-flex" style="gap:8px"><span class="pill ok"><span class="dot"></span>Protected</span><button class="circle-btn"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2.5"/><path d="M8 11V7.5a4 4 0 0 1 8 0V11"/></svg></button></div></div>
+    <h1 class="h-large">Hi, Ella</h1>
+    <div class="card" style="padding:20px;display:flex;align-items:center;gap:20px">
+      <svg width="108" height="108" viewBox="0 0 108 108" aria-hidden="true"><circle cx="54" cy="54" r="46" fill="none" stroke="var(--surface-2)" stroke-width="10"/><circle cx="54" cy="54" r="46" fill="none" stroke="var(--primary)" stroke-width="10" stroke-linecap="round" stroke-dasharray="289" stroke-dashoffset="208" transform="rotate(-90 54 54)"/><text x="54" y="54" text-anchor="middle" font-family="Inter" font-size="23" font-weight="700" letter-spacing="-.5" fill="var(--ink)">50m</text><text x="54" y="72" text-anchor="middle" font-family="Inter" font-size="11" fill="var(--ink-3)">left today</text></svg>
+      <div class="stack g12" style="flex:1;font-size:14px">
+        <div class="row-flex" style="gap:8px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="4"/><path d="M6 12h4M8 10v4M15 11h.01M18 13h.01"/></svg><span style="flex:1">Games</span><b style="font-weight:600">15m</b></div>
+        <div class="row-flex" style="gap:8px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="m10 9 5 3-5 3Z"/></svg><span style="flex:1">Video</span><b style="font-weight:600">50m</b></div>
+        <div class="row-flex" style="gap:8px;color:var(--ink-3)"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9z"/></svg><span style="flex:1">Bedtime</span><b style="font-weight:600">8:30</b></div>
+      </div>
+    </div>
+    <div class="stack g8"><button class="btn primary"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Ask for more time</button><button class="btn soft"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>Ask for a new app</button></div>
+    <div><div class="label">Always available</div>
+      <div class="card" style="padding:14px 10px;display:flex;justify-content:space-around">
+        <div class="stack g4" style="align-items:center"><span class="tile" style="width:46px;height:46px;border-radius:13px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg></span><span class="cap" style="color:var(--ink-2)">Call Mom</span></div>
+        <div class="stack g4" style="align-items:center"><span class="tile" style="width:46px;height:46px;border-radius:13px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg></span><span class="cap" style="color:var(--ink-2)">Text</span></div>
+        <div class="stack g4" style="align-items:center"><span class="tile plain" style="width:46px;height:46px;border-radius:13px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18v-5a5 5 0 0 1 10 0v5"/><path d="M4 21h16"/><path d="M12 3v1.5M4.6 6.6l1 1M19.4 6.6l-1 1"/></svg></span><span class="cap" style="color:var(--ink-2)">Emergency</span></div>
+      </div></div>
+    <div class="art texture" style="border-radius:18px;overflow:hidden;min-height:112px;display:flex;background-position:center 80%">
+      <div class="scrim" style="position:absolute;inset:0"></div>
+      <div class="stack g4" style="position:relative;z-index:1;margin-top:auto;padding:16px"><span class="verse" style="font-size:18px;color:#fff">Be kind to one another, tenderhearted, forgiving.</span><span class="ref" style="color:rgba(255,255,255,.7)">EPHESIANS 4:32</span></div>
+    </div>
+  </div>
+  <div class="home-ind"></div>
+</div>
+</body>
+</html>

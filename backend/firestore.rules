@@ -1,0 +1,48 @@
+rules_version = '2';
+
+// Steadfast: clients read; Cloud Functions write. Nothing here can widen what leaves a phone.
+service cloud.firestore {
+  match /databases/{db}/documents {
+    function signedIn() { return request.auth != null; }
+    function me() { return request.auth.uid; }
+    function isPartnerOf(owner) {
+      return exists(/databases/$(db)/documents/users/$(owner)/partners/$(me()));
+    }
+
+    match /users/{uid} {
+      allow read: if signedIn() && (me() == uid || isPartnerOf(uid));
+      // The owner may rename themselves and change what partners receive; nothing else.
+      allow update: if signedIn() && me() == uid
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['displayName', 'sharing']);
+
+      match /partners/{partnerUid} {
+        allow read: if signedIn() && (me() == uid || me() == partnerUid);
+        // Either side can end the partnership.
+        allow delete: if signedIn() && (me() == uid || me() == partnerUid);
+      }
+      match /watching/{ownerUid} {
+        allow read, delete: if signedIn() && me() == uid;
+      }
+      // Push tokens for this person's devices.
+      match /tokens/{token} {
+        allow read, write: if signedIn() && me() == uid;
+      }
+    }
+
+    match /devices/{deviceId} {
+      allow read: if signedIn() && (resource.data.ownerUid == me() || isPartnerOf(resource.data.ownerUid));
+      // Events keep flagged domains, so only the owner reads them. Partners get alerts instead.
+      match /events/{eventId} {
+        allow read: if signedIn() && get(/databases/$(db)/documents/devices/$(deviceId)).data.ownerUid == me();
+      }
+    }
+
+    match /alerts/{alertId} {
+      allow read: if signedIn() && resource.data.recipientUid == me();
+      allow update: if signedIn() && resource.data.recipientUid == me()
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['read']);
+    }
+
+    // deviceSecrets and invites: Cloud Functions only.
+  }
+}

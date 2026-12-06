@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Splash</title>
+<link rel="stylesheet" href="steadfast.css">
+<style>
+.splash { flex: 1; display: flex; flex-direction: column; align-items: center; padding: 0 40px 56px; text-align: center; }
+.brand { margin-top: 132px; display: flex; flex-direction: column; align-items: center; gap: 20px; }
+.logo-tile { width: 104px; height: 104px; border-radius: 24px; background: var(--bg); display: flex; align-items: center; justify-content: center; box-shadow: 0 12px 32px rgba(8, 24, 48, .28), 0 2px 6px rgba(8, 24, 48, .18); }
+.wordmark { font-family: var(--serif); font-size: 40px; font-weight: 600; letter-spacing: -.01em; line-height: 1; }
+.tagline { font-size: 15px; color: var(--on-blue-muted); margin-top: -8px; }
+.verse { margin-top: auto; display: flex; flex-direction: column; align-items: center; gap: 14px; }
+.verse q { font-family: var(--serif); font-style: italic; font-weight: 400; font-size: 21px; line-height: 1.45; quotes: '\201C' '\201D'; }
+.verse cite { font-style: normal; font-size: 13px; font-weight: 600; letter-spacing: .06em; color: var(--yellow); }
+.dots { display: flex; gap: 6px; margin-top: 10px; }
+.dots span { width: 6px; height: 6px; border-radius: 3px; background: rgba(214, 228, 245, .35); }
+.dots span.on { width: 18px; background: var(--yellow); }
+.loading { margin-top: 48px; display: flex; align-items: center; gap: 10px; font-size: 13px; color: var(--on-blue-muted); }
+.spinner { width: 14px; height: 14px; border-radius: 7px; border: 2px solid rgba(214, 228, 245, .3); border-top-color: var(--yellow); }
+</style>
+</head>
+<body>
+<div class="screen screen--blue">
+  <div class="statusbar"><span>9:41</span><span class="sys"><svg width="18" height="12" viewBox="0 0 18 12" fill="currentColor"><rect y="8" width="3" height="4" rx="1"/><rect x="5" y="5.5" width="3" height="6.5" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" width="3" height="12" rx="1"/></svg><svg width="16" height="12" viewBox="0 0 16 12" fill="currentColor"><path d="M8 2.3c2.3 0 4.4.9 6 2.4l1.3-1.3C13.4 1.5 10.8.4 8 .4S2.6 1.5.7 3.4L2 4.7c1.6-1.5 3.7-2.4 6-2.4Z"/><path d="M8 5.8c1.3 0 2.6.5 3.5 1.4l1.3-1.3C11.5 4.7 9.8 4 8 4s-3.5.7-4.8 1.9l1.3 1.3C5.4 6.3 6.7 5.8 8 5.8Z"/><path d="M8 9.2c.5 0 1 .2 1.4.6L8 11.6 6.6 9.8c.4-.4.9-.6 1.4-.6Z"/></svg><svg width="27" height="13" viewBox="0 0 27 13"><rect x=".5" y=".5" width="23" height="12" rx="3.5" fill="none" stroke="currentColor" opacity=".4"/><rect x="2" y="2" width="20" height="9" rx="2" fill="currentColor"/><path d="M25 4.5v4c.8-.3 1.4-1.1 1.4-2s-.6-1.7-1.4-2Z" fill="currentColor" opacity=".4"/></svg></span></div>
+  <div class="splash">
+    <div class="brand">
+      <div class="logo-tile"><svg width="78" height="48" viewBox="0 0 88 54" aria-hidden="true" fill="none" stroke-width="5.5" stroke-linecap="round"><path d="M4 50a40 40 0 0 1 80 0" stroke="#E5484D"/><path d="M10 50a34 34 0 0 1 68 0" stroke="#F28C28"/><path d="M16 50a28 28 0 0 1 56 0" stroke="#F5C542"/><path d="M22 50a22 22 0 0 1 44 0" stroke="#3FA15A"/><path d="M28 50a16 16 0 0 1 32 0" stroke="#2E6FD8"/><path d="M34 50a10 10 0 0 1 20 0" stroke="#7B4FC9"/></svg></div>
+      <div class="wordmark">Steadfast</div>
+      <div class="tagline">Accountability, grounded in grace</div>
+    </div>
+    <div class="verse">
+      <q>Blessed is the man who remains steadfast under trial.</q>
+      <cite>JAMES 1:12</cite>
+      <div class="dots" aria-hidden="true"><span class="on"></span><span></span><span></span><span></span></div>
+    </div>
+    <div class="loading"><span class="spinner"></span>Checking your protections</div>
+  </div>
+  <div class="home-indicator"></div>
+</div>
+</body>
+</html>

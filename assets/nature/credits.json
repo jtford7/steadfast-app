@@ -1,0 +1,65 @@
+[
+ {
+  "key": "grand-prismatic",
+  "place": "Yellowstone National Park, Wyoming",
+  "photographer": "Jim Peaco, National Park Service",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Grand_prismatic_spring.jpg"
+ },
+ {
+  "key": "zion-kolob",
+  "place": "Zion National Park, Utah",
+  "photographer": "Michael Gäbler",
+  "license": "CC BY 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Kolob_Canyons_part_of_Zion_National_Park.JPG"
+ },
+ {
+  "key": "teton-oxbow",
+  "place": "Grand Teton National Park, Wyoming",
+  "photographer": "Michael Gäbler",
+  "license": "CC BY 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Oxbow_Bend_outlook_in_the_Grand_Teton_National_Park.jpg"
+ },
+ {
+  "key": "bryce-hoodoos",
+  "place": "Bryce Canyon National Park, Utah",
+  "photographer": "Michael Gäbler",
+  "license": "CC BY 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Hoodoos_in_the_Bryce_Canyon_National_Park.jpg"
+ },
+ {
+  "key": "moraine-lake",
+  "place": "Moraine Lake, Banff National Park, Canada",
+  "photographer": "Gorgo",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Moraine_Lake_17092005.jpg"
+ },
+ {
+  "key": "matterhorn",
+  "place": "The Matterhorn, Swiss Alps",
+  "photographer": "Sam Ferrara samferrara",
+  "license": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Matterhorn_sunset_2016_(Unsplash).jpg"
+ },
+ {
+  "key": "mount-fuji",
+  "place": "Mount Fuji, Japan",
+  "photographer": "Romain Guy from San Francisco, USA",
+  "license": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Mount_Fuji_at_sunset,_March_2025.jpg"
+ },
+ {
+  "key": "aurora",
+  "place": "Northern lights",
+  "photographer": "Stephan Sprinz",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Aurora_and_perseids.jpg"
+ },
+ {
+  "key": "grand-canyon-blue",
+  "place": "Grand Canyon at blue hour, Arizona",
+  "photographer": "Michael Gäbler",
+  "license": "CC BY 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Hazy_blue_hour_in_Grand_Canyon.JPG"
+ }
+]

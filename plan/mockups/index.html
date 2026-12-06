@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Steadfast App Screens</title>
+<link rel="stylesheet" href="steadfast.css">
+<style>
+body { background: #EEEBE3; }
+.board { max-width: 1880px; margin: 0 auto; padding: 56px 48px 96px; }
+.masthead { display: flex; justify-content: space-between; align-items: flex-end; gap: 40px; flex-wrap: wrap; padding-bottom: 32px; border-bottom: 1px solid #DCD8CD; }
+.id { display: flex; align-items: center; gap: 18px; }
+.id .tile { width: 60px; height: 60px; border-radius: 15px; background: var(--bg); box-shadow: var(--shadow-card), 0 6px 16px rgba(26, 36, 51, .08); display: flex; align-items: center; justify-content: center; }
+.id h1 { margin: 0; font-family: var(--serif); font-size: 34px; font-weight: 600; letter-spacing: -.015em; line-height: 1.1; }
+.id p { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
+.spec { display: flex; gap: 40px; font-size: 12px; color: var(--muted); }
+.spec h2 { margin: 0 0 10px; font-size: 12px; font-weight: 600; color: var(--ink); }
+.swatches { display: flex; gap: 6px; }
+.swatches span { width: 28px; height: 28px; border-radius: 8px; box-shadow: inset 0 0 0 1px rgba(26, 36, 51, .1); }
+.type-row { display: flex; gap: 20px; align-items: baseline; }
+.type-row .serif { font-family: var(--serif); font-size: 24px; font-weight: 600; color: var(--ink); }
+.type-row .sans { font-size: 18px; font-weight: 600; color: var(--ink); }
+
+.flow { padding-top: 48px; }
+.flow-head { display: flex; align-items: baseline; gap: 16px; padding-bottom: 20px; margin-bottom: 28px; border-bottom: 1px solid #DCD8CD; }
+.flow-head h2 { margin: 0; font-family: var(--serif); font-size: 24px; font-weight: 600; letter-spacing: -.01em; }
+.flow-head p { margin: 0; font-size: 14px; color: var(--muted); }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, 414px); gap: 56px 36px; }
+figure { margin: 0; width: 414px; }
+.device { position: relative; padding: 12px; border-radius: 60px; background: #10151E; box-shadow: inset 0 0 0 1.5px #3A4150, 0 30px 60px -20px rgba(26, 36, 51, .35), 0 12px 24px -12px rgba(26, 36, 51, .25); }
+.device iframe { display: block; width: 390px; height: 844px; border: 0; border-radius: 48px; background: var(--bg); }
+.island { position: absolute; top: 23px; left: 50%; width: 122px; height: 35px; margin-left: -61px; border-radius: 18px; background: #000; }
+figcaption { padding: 20px 4px 0; display: flex; gap: 12px; }
+figcaption .n { font-size: 13px; font-weight: 600; color: var(--muted); font-feature-settings: 'tnum' 1; padding-top: 1px; }
+figcaption em { display: none; }
+figcaption em.x { display: block; font-style: normal; font-size: 12px; font-weight: 600; color: var(--gold); margin-bottom: 2px; }
+figcaption b { display: block; font-size: 15px; font-weight: 600; }
+figcaption span { display: block; font-size: 13px; line-height: 1.45; color: var(--muted); margin-top: 2px; }
+</style>
+</head>
+<body>
+<div class="board">
+  <header class="masthead">
+    <div class="id">
+      <div class="tile"><svg width="44" height="27" viewBox="0 0 88 54" aria-hidden="true" fill="none" stroke-width="6" stroke-linecap="round"><path d="M4 50a40 40 0 0 1 80 0" stroke="#E5484D"/><path d="M10 50a34 34 0 0 1 68 0" stroke="#F28C28"/><path d="M16 50a28 28 0 0 1 56 0" stroke="#F5C542"/><path d="M22 50a22 22 0 0 1 44 0" stroke="#3FA15A"/><path d="M28 50a16 16 0 0 1 32 0" stroke="#2E6FD8"/><path d="M34 50a10 10 0 0 1 20 0" stroke="#7B4FC9"/></svg></div>
+      <div>
+        <h1>Steadfast</h1>
+        <p>iOS app screens · v0.4 · September 2026</p>
+      </div>
+    </div>
+    <div class="spec">
+      <div>
+        <h2>Color</h2>
+        <div class="swatches">
+          <span style="background:#1F4E8C" title="Blue #1F4E8C"></span>
+          <span style="background:#2E63A8" title="Blue mid #2E63A8"></span>
+          <span style="background:#E4EDF8" title="Blue soft #E4EDF8"></span>
+          <span style="background:#F5C542" title="Yellow #F5C542"></span>
+          <span style="background:#FFF6D6" title="Yellow soft #FFF6D6"></span>
+          <span style="background:#FAF8F2" title="Off-white #FAF8F2"></span>
+          <span style="background:#1A2433" title="Ink #1A2433"></span>
+          <span style="background:#A33B2B" title="Alert #A33B2B"></span>
+        </div>
+      </div>
+      <div>
+        <h2>Type</h2>
+        <div class="type-row"><span class="serif">Fraunces</span><span class="sans">Public Sans</span></div>
+      </div>
+    </div>
+  </header>
+
+    <section class="flow">
+    <div class="flow-head"><h2>Getting started</h2><p>Why guardrails, then one setup for two modes.</p></div>
+    <div class="grid">
+      <figure><div class="device"><iframe src="main.html" title="Splash"></iframe><div class="island"></div></div>
+        <figcaption><span class="n">01</span><div><b>Splash</b><span>Rotating verse while protections are checked.</span></div></figcaption></figure>
+      <figure><div class="device"><iframe src="why.html" title="Why guardrails"></iframe><div class="island"></div></div>
+        <figcaption><span class="n">02</span><div><b>Why guardrails</b><span>Deuteronomy 22:8: build a railing so no one falls. Prevention is love.</span></div></figcaption></figure>
+      <figure><div class="device"><iframe src="choosemode.html" title="Choose a mode"></iframe><div class="island"></div></div>
+        <figcaption><span class="n">03</span><div><b>Choose a mode</b><span>Adult accountability or parental controls.</span></div></figcaption></figure>
+      <figure><div class="device"><iframe src="safety.html" title="Safety protection"></iframe><div class="island"></div></div>
+        <figcaption><span class="n">04</span><div><b>Safety protection</b><span>Filtering and tamper protection every mode gets.</span></div></figcaption></figure>
+    </div>
+  </section>
+  <section class="flow">
+    <div class="flow-head"><h2>Adult · accountability</h2><p>Grace, not shame. Partners walk with you.</p></div>
+    <div class="grid">
+      <figure><div class="device"><iframe src="invitepartner.html" title="Invite a partner"></iframe><div class="island"></div></div>
+        <figcaption><span class="n">05</span><div><b>Invite a partner</b><span>States plainly what a partner sees and never sees.</span></div></figcaption></figure>
+      <figure><div class="device"><iframe src="home.html" title="Home"></iframe><div class="island"></div></div>
+        <figcaption><span class="n">06</span><div><b>Home</b><span>Protection status first, one tap to reach out.</span></div></figcaption></figure>
+      <figure><div class="device"><iframe src="blocked.html" title="Blocked moment"></iframe><div class="island"></div></div>
+        <figcaption><span class="n">07</span><div><b>Blocked moment</b><span>Opened from the notification when a flagged site is stopped.</span></div></figcaption></figure>
+      <figure><div class="device"><iframe src="reachout.html" title="Reach out"></iframe><div class="island"></div></div>
+        <figcaption><span class="n">08</span><div><b>Reach out</b><span>Quick messages, plus 988 when it's more than temptation.</span></div></figcaption></figure>
+      <figure><div class="device"><iframe src="partneralerts.html" title="Partner view"></iframe><div class="island"></div></div>
+        <figcaption><span class="n">09</span><div><b>Partner view</b><span>Red is reserved for protection turned off.</span></div></figcaption></figure>
+      <figure><div class="device"><iframe src="weekly.html" title="Weekly summary"></iframe><div class="island"></div></div>
+        <figcaption><span class="n">10</span><div><b>Weekly summary</b><span>What partners get every Sunday. Counts, never content.</span></div></figcaption></figure>
+      <figure><div class="device"><iframe src="partners.html" title="Partners"></iframe><div class="island"></div></div>
+        <figcaption><span class="n">11</span><div><b>Partners</b><span>A primary and a backup, so someone always answers.</span></div></figcaption></figure>
+      <figure><div class="device"><iframe src="verses.html" title="Encouragement"></iframe><div class="island"></div></div>
+        <figcaption><span class="n">12</span><div><b>Encouragement</b><span>Verse of the day and collections for hard moments.</span></div></figcaption></figure>
+    </div>
+  </section>
+  <section class="flow">
+    <div class="flow-head"><h2>Child · parental controls</h2><p>Everything a parent might want, with the child's side of the story.</p></div>
+    <div class="grid">
+      <figure><div class="device"><iframe src="childage.html" title="Age preset"></iframe><div class="island"></div></div>
+        <figcaption><span class="n">13</span><div><b>Age preset</b><span>Sensible blocks from day one, editable later.</span></div></figcaption></figure>
+      <figure><div class="device"><iframe src="parentdashboard.html" title="Family dashboard"></iframe><div class="island"></div></div>
+        <figcaption><span class="n">14</span><div><b>Family dashboard</b><span>Requests, device health and screen time at a glance.</span></div></figcaption></figure>
+      <figure><div class="device"><iframe src="parentalerts.html" title="Alerts"></iframe><div class="island"></div></div>
+        <figcaption><span class="n">15</span><div><b>Alerts</b><span>Tamper alerts first, and nudges to loosen limits as kids grow.</span></div></figcaption></figure>
+      <figure><div class="device"><iframe src="blocksites.html" title="Blocked websites"></iframe><div class="island"></div></div>
+        <figcaption><span class="n">16</span><div><b>Blocked websites</b><span>Locked safety categories plus parent-chosen ones.</span></div></figcaption></figure>
+      <figure><div class="device"><iframe src="blockapps.html" title="Blocked apps"></iframe><div class="island"></div></div>
+        <figcaption><span class="n">17</span><div><b>Blocked apps</b><span>Pre-blocked app categories, limits and approvals.</span></div></figcaption></figure>
+      <figure><div class="device"><iframe src="limits.html" title="Time limits"></iframe><div class="island"></div></div>
+        <figcaption><span class="n">18</span><div><b>Time limits</b><span>Bedtime, school time and daily limits per category.</span></div></figcaption></figure>
+      <figure><div class="device"><iframe src="kidhome.html" title="Child's device"></iframe><div class="island"></div></div>
+        <figcaption><span class="n">19</span><div><b>Child's device</b><span>Time left, requests, contacts that always work.</span></div></figcaption></figure>
+      <figure><div class="device"><iframe src="kidrequest.html" title="Ask for more time"></iframe><div class="island"></div></div>
+        <figcaption><span class="n">20</span><div><b>Ask for more time</b><span>Kids ask instead of hunting for loopholes.</span></div></figcaption></figure>
+    </div>
+  </section>
+</div>
+</body>
+</html>
